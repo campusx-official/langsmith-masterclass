@@ -1,5 +1,7 @@
 # pip install -U langchain langchain-openai langchain-community faiss-cpu pypdf python-dotenv
 
+//it has two problems it is not tracing pdfloading,chunking ,embedding gen and secondly it is doing all these steps in each run and not storing embeddings 
+
 import os
 from dotenv import load_dotenv
 from langchain_community.document_loaders import PyPDFLoader
